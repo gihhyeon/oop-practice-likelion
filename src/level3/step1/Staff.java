@@ -1,4 +1,18 @@
 package level3.step1;
 
-public class Staff {
+public class Staff extends Member {
+
+    public Staff(String name) {
+        super(name);
+    }
+
+    @Override
+    public String getRole() {
+        return "운영진";
+    }
+
+    @Override
+    public void doTask() {
+        System.out.println(getName() + "님은 세션 자료를 준비하고 발표를 진행합니다.");
+    }
 }
